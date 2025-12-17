@@ -7,5 +7,6 @@
 
 
 * Read up on CAF
+  * [CAF details page](https://aws.amazon.com/what-is/cloud-adoption-framework/)
 
 # Terraform
