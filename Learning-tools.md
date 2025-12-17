@@ -1,4 +1,5 @@
 # AWS Skills Builder
 
-## Enrolled
-- AWS Cloud Practitioner Essentials
+See the [AWS Skill Builder](https://skillbuilder.aws/learn) for starred, enrolled, complete courses. 
+
+# Youtube channels
