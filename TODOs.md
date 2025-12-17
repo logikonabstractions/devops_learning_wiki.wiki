@@ -1,7 +1,7 @@
 # AWS 
 * Read up on [WAF](https://aws.amazon.com/architecture/well-architected/)
- * The details of each 6 pillars
- * WAF Lenses (below) and WAF Guidance (below)
+  * The details of each 6 pillars
+  * WAF Lenses (below) and WAF Guidance (below)
 
 
 
