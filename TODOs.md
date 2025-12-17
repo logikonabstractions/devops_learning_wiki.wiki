@@ -1,3 +1,6 @@
+# Practical exercise
+* Provision 3 ec2 instances with Terraform on my aws account
+
 # AWS 
 * Read up on [WAF](https://aws.amazon.com/architecture/well-architected/)
   * The details of each 6 pillars
