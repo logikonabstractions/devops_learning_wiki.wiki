@@ -1,5 +1,5 @@
 # Practical exercise
-* Provision 3 ec2 instances with Terraform on my aws account
+* ~~Provision 3 ec2 instances with Terraform on my aws account~~
   * instance type
   * ami
   * region & AZ
