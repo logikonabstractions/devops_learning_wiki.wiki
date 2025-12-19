@@ -1,8 +1,8 @@
 # Practical exercise
 * ~~Provision 3 ec2 instances with Terraform on my aws account~~
-  * instance type
-  * ami
-  * region & AZ
+  * ~~instance type~~
+  * ~~ami~~
+  * ~~region & AZ~~
   * user data (script to run at launch)
   * we'll install/run nginx
   * visit the public IP & see it is running
